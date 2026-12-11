@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/brisah954680/makefun-works-on-my-machine/rank.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 [![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/brisah954680/makefun-works-on-my-machine/reward.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
-One line, at most 200 characters — the excuse after "it works on my machine".
+One single-line excuse for when code works on one machine and nowhere else.
 
 ## Entry
 
-> because my machine runs on vibes, duct tape, and a config file I swore I committed but definitely didn't.
+> It works on my machine — mine has the right vibes, the right coffee, and a firewall that fears me.
 
 ## Run
 
@@ -16,4 +16,4 @@ One line, at most 200 characters — the excuse after "it works on my machine".
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt`.
+This writes the entry to `/output/entry.txt`.
