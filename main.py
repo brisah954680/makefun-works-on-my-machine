@@ -1,14 +1,18 @@
-# quantum-penguin-4821 excuse engine: one line, zero accountability
+# works-machine-vibes-4817
 import os
 
-ENTRY = "because my machine runs on vibes, duct tape, and a config file I swore I committed but definitely didn't."
+ENTRY = "It works on my machine — mine has the right vibes, the right coffee, and a firewall that fears me."
 
-# lunar-wombat-7390 writes the excuse to disk, exactly as spoken
+
+# coffee-firewall-note-9023
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w") as f:
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
+    print(ENTRY)
+    print(f"Characters: {len(ENTRY)}")
 
-# velvet-cactus-9154 only runs when called directly, like a good excuse
+
+# allergic-machine-guard-1357
 if __name__ == "__main__":
     main()
